@@ -1,18 +1,6 @@
-Copyright (c) 2026 Numan Çalık. All rights reserved.
-
-This software is proprietary. Redistribution of the source is not permitted
-without prior written permission.
-
----
-
-Portions of the WebSocket remote-control client are derived from M9Volume
-(https://github.com/omarozt/M9Volume), Copyright (c) 2026 Omer Faruk Oztemiz,
-and are used under the MIT License. The MIT notice below applies only to
-those portions.
-
 MIT License
 
-Copyright (c) 2026 Omer Faruk Oztemiz
+Copyright (c) 2026 Numan Çalık
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -31,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Portions of the WebSocket remote-control client are derived from M9Volume
+(https://github.com/omarozt/M9Volume), Copyright (c) 2026 Omer Faruk Oztemiz,
+and are used under the MIT License.

@@ -63,4 +63,4 @@ Always-live (independent of the Forward-keys toggle):
 
 ## License
 
-Proprietary. See [`LICENSE`](LICENSE).
+MIT. See [`LICENSE`](LICENSE).
