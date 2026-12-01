@@ -64,3 +64,5 @@ Always-live (independent of the Forward-keys toggle):
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+
+Portions of the WebSocket remote-control client are derived from [M9Volume](https://github.com/omarozt/M9Volume), Copyright (c) 2026 Omer Faruk Oztemiz, and are used under the MIT License.
